@@ -1,0 +1,5 @@
+- Windows 11 environmnet + .Net Core 3.1
+- unzip the file
+- cd ReportCreator\ReportCreator\
+- run command: dotnet build
+- run command: dotnet test
